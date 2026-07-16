@@ -1,0 +1,19 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+frontend/dist/
+
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
